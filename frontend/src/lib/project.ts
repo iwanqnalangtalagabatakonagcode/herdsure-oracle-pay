@@ -1,0 +1,20 @@
+export const project = {
+  name: "HerdSure Oracle Pay",
+  oldName: "Livestock Health Insurance with IoT Monitoring",
+  slug: "herdsure-oracle-pay",
+  track: "Track 5 Social Impact",
+  oneLine: "Parametric livestock insurance that releases XLM SAC payouts when verified health and IoT signals prove a covered event.",
+  users: "smallholder livestock farmers, veterinary cooperatives, and rural insurers",
+  approach: "Parametric insurance escrow",
+  integration: "Reflector Oracle is documented as the future weather and price feed path; the prototype uses verifier-scored health data in Soroban state.",
+  contractId: process.env.NEXT_PUBLIC_CONTRACT_ID || "CDEHXVPPGGFO2M2H62W3ZBKJUXSMN6Y2P7U6JPDVO6F7JM4SFBVFJNIE",
+  rpcUrl: process.env.NEXT_PUBLIC_SOROBAN_RPC || "https://soroban-testnet.stellar.org",
+  horizonUrl: process.env.NEXT_PUBLIC_HORIZON_URL || "https://horizon-testnet.stellar.org",
+  network: "testnet",
+  functions: {
+    create: "open_policy",
+    fund: "fund_policy",
+    attest: "verify_claim",
+    release: "release_payout",
+  },
+};
